@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Analytics Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <div id="app">
+        <header>
+            <div class="header-content">
+                <h1>Dashboard de Rendimiento Analytics</h1>
+                <p>Análisis de ventas de los últimos 90 días</p>
+            </div>
+            <div class="header-actions">
+                <span id="status-badge" class="badge">Conectando a Supabase...</span>
+            </div>
+        </header>
+
+        <main>
+            <!-- KPI Cards Section -->
+            <section class="kpi-grid">
+                <div class="kpi-card" id="kpi-revenue">
+                    <h3>Facturación Total</h3>
+                    <div class="value">$0.00</div>
+                    <div class="trend up">Serie de 90 días</div>
+                </div>
+                <div class="kpi-card" id="kpi-orders">
+                    <h3>Pedidos Totales</h3>
+                    <div class="value">0</div>
+                    <div class="trend">En procesado</div>
+                </div>
+                <div class="kpi-card" id="kpi-customers">
+                    <h3>Clientes Activos</h3>
+                    <div class="value">0</div>
+                    <div class="trend">Únicos</div>
+                </div>
+                <div class="kpi-card" id="kpi-returns">
+                    <h3>Tasa de Devolución</h3>
+                    <div class="value">0.0%</div>
+                    <div class="trend down">Basado en pedidos</div>
+                </div>
+            </section>
+
+            <!-- Charts Section -->
+            <section class="charts-grid">
+                <div class="chart-container large">
+                    <h3>Evolución de Ventas Diarias</h3>
+                    <div id="sales-evolution-chart"></div>
+                </div>
+                <div class="chart-container">
+                    <h3>Ventas por Categoría</h3>
+                    <div id="category-chart"></div>
+                </div>
+                <div class="chart-container">
+                    <h3>Distribución de Pagos</h3>
+                    <div id="payment-chart"></div>
+                </div>
+                <div class="chart-container large">
+                    <h3>Top Países por Envío</h3>
+                    <div id="geo-chart"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Admin Dashboard - Powered by Supabase & ApexCharts</p>
+        </footer>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
